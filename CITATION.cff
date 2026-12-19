@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "Cite this source and evidence edition using the publication record, if registered. AI-assisted development; investigator-run verification is partial across environments; no blind external replication."
+title: "AI-Driven Predictive Maintenance and Cybersecurity Anomaly Detection for Industrial Robotic Systems"
+version: "1.0-source"
+type: software
+license:
+  - MIT
+  - CC-BY-4.0
+authors:
+  - family-names: Owopetu
+    given-names: Anuoluwapo Folarin
+    affiliation: Independent Researcher, United States
+abstract: "Reproducible retrospective protective-stop detection, IoT flow classification and an offline validation-only monitoring prototype. No evidence of advance forecasting, zero-day detection or deployment."
+keywords:
+  - industrial robotics
+  - operational technology
+  - anomaly detection
+  - reproducibility
+  - protective stops
